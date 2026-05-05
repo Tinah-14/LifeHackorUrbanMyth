@@ -1,0 +1,7 @@
+com.example.lifehackorurbanmyth.app-pngs-0 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\build\generated\res\pngs\debug
+com.example.lifehackorurbanmyth.app-updated_navigation_xml-1 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\build\generated\updated_navigation_xml\debug
+com.example.lifehackorurbanmyth.app-packageDebugResources-2 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.lifehackorurbanmyth.app-packageDebugResources-3 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.lifehackorurbanmyth.app-debug-4 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.lifehackorurbanmyth.app-debug-5 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\src\debug\res
+com.example.lifehackorurbanmyth.app-main-6 C:\Users\nthab\AndroidStudioProjects\LifeHackorUrbanMyth\app\src\main\res
